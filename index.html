@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>JS Spreadsheet - Organizador</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>📊 Mini Planilha de Organização</h1>
+    
+    <div class="input-group">
+      <input type="text" id="task" placeholder="Item/Tarefa">
+      <select id="priority">
+        <option value="Baixa">Baixa</option>
+        <option value="Média">Média</option>
+        <option value="Alta">Alta</option>
+      </select>
+      <input type="date" id="deadline">
+      <button onclick="addData()">Adicionar</button>
+    </div>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Item</th>
+          <th>Prioridade</th>
+          <th>Prazo</th>
+          <th>Ações</th>
+        </tr>
+      </thead>
+      <tbody id="table-body">
+        </tbody>
+    </table>
+    <button class="btn-clear" onclick="clearAll()">Limpar Tudo</button>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
